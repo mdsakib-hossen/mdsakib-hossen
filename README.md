@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Hey+there!+I'm+Md.+Sakib+Hossen+%F0%9F%91%8B&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Competitive%20Programmer%20%7C%20AI%2FML%20Learner&descAlignY=58&descSize=18&descColor=a78bfa" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Competitive+Programmer;AI%2FML+Engineer+%7C+Aspiring+Grandmaster;Software+Developer;CST+Student+%40+BPI+Rajshahi;Shohoj+Coding+Campus+Ambassador)](https://github.com/mdsakib-hossen)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Competitive+Programmer;Codeforces+Pupil;AI%2FML+Engineer+%7C+Aspiring+Grandmaster;Software+Developer;CST+Student+%40+BPI+Rajshahi;Shohoj+Coding+Campus+Ambassador)](https://github.com/mdsakib-hossen)
 
 <br/>
 
@@ -15,7 +15,8 @@
 
 <br/>
 
-[![CodeChef](https://img.shields.io/badge/CodeChef-⭐⭐%201424%20Div3-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/mdsakib_dev)
+[![Codeforces Pupil](https://img.shields.io/badge/Codeforces-Pupil-22c55e?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/mdsakibhossen)
+[![CodeChef](https://img.shields.io/badge/CodeChef-⭐⭐%202--Star-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/mdsakib_dev)
 [![XPSC](https://img.shields.io/badge/XPSC-Member-a78bfa?style=for-the-badge&logoColor=white)](https://github.com/mdsakib-hossen)
 [![Ambassador](https://img.shields.io/badge/Shohoj_Coding-Ambassador-f472b6?style=for-the-badge&logoColor=white)](https://github.com/mdsakib-hossen)
 
@@ -34,6 +35,7 @@ class SakibHossen:
         self.department  = "Computer Science & Technology (CST)"
         self.role        = ["Software Developer", "Competitive Programmer", "AI/ML Learner"]
         self.ambassador  = "Shohoj Coding Campus Ambassador"
+        self.cf_rank     = "Codeforces Pupil"
         self.goals       = ["CP Grandmaster", "AI/ML Engineer"]
         self.currently   = "Building Karigori Result & Portfolio"
         self.fun_fact    = "I don't just write code — I solve problems, then build things 🚀"
@@ -76,7 +78,7 @@ me.say_hi()
 | Platform | Handle | Rating | Division | Global Rank | Country Rank |
 |:--------:|:------:|:------:|:--------:|:-----------:|:------------:|
 | 🍴 **CodeChef** | [mdsakib_dev](https://www.codechef.com/users/mdsakib_dev) | ⭐⭐ **1424** | Div 3 | 38,883 | 946 |
-| 💙 **Codeforces** | [mdsakibhossen](https://codeforces.com/profile/mdsakibhossen) | — | — | — | — |
+| 💙 **Codeforces** | [mdsakibhossen](https://codeforces.com/profile/mdsakibhossen) | 🟢 **1243** | Pupil | — | — |
 | 🟡 **LeetCode** | [mdsakib-dev](https://leetcode.com/u/mdsakib-dev/) | — | — | — | — |
 
 </div>
